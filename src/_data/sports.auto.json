@@ -264,7 +264,7 @@
       "slug": "girls-varsity-lacrosse",
       "sportSlug": "lacrosse",
       "scheduleUrl": "https://www.schedulegalaxy.com/schools/719/teams/270247",
-      "gameCount": 0
+      "gameCount": 1
     },
     {
       "id": "270256",
@@ -1063,6 +1063,29 @@
       "url": "https://www.schedulegalaxy.com/schools/719/teams/270328/games/1561259",
       "seasonYear": "2026",
       "summary": "Girls Varsity Softball v. Roy C Ketcham/ Wappingers JHS"
+    },
+    {
+      "id": "sports-1573639",
+      "gameId": "1573639",
+      "teamId": "270247",
+      "teamName": "Girls Varsity Lacrosse",
+      "teamSlug": "girls-varsity-lacrosse",
+      "sport": "Lacrosse",
+      "sportSlug": "lacrosse",
+      "gender": "Girls",
+      "level": "Varsity",
+      "opponent": "John Jay HS/ Van Wyck JHS (Wappingers)",
+      "isHome": false,
+      "title": "Girls Varsity Lacrosse at John Jay HS/ Van Wyck JHS (Wappingers)",
+      "gameType": "Regular Season",
+      "notes": "",
+      "startDate": "2027-05-04",
+      "startTime": "17:00",
+      "endTime": null,
+      "locationName": "JJ Soccer / LAX / Flag Football Field",
+      "url": "https://www.schedulegalaxy.com/schools/719/teams/270247/games/1573639",
+      "seasonYear": "2026",
+      "summary": "Girls Varsity Lacrosse @ John Jay HS/ Van Wyck JHS (Wappingers)"
     }
   ]
 }
