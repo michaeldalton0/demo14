@@ -1,5 +1,5 @@
 export default {
-  "generatedAt": "2026-12-01T22:35:11.708Z",
+  "generatedAt": "2026-12-01T23:45:51.056Z",
   "itemCount": 339,
   "items": [
     {
@@ -1659,15 +1659,6 @@ export default {
       "text": "Learn how to use absolute cell references and work with summary and detail worksheets.\n\nLearning\n\nIntro to Microsoft Excel, Part 3\n\nLearn how to use absolute cell references and work with summary and detail worksheets.\n\nAbout this event\n\nLearn how to use absolute cell references and work with summary and detail worksheets. Students should have taken Intro to Excel, Parts 1 and 2, or have had comparable experience. Check the library page for registration, tickets, and any schedule updates.\n\nAt a Glance\n\nStatus\n\nPast\n\nDate\n\nWednesday, October 21, 2026\n\nTime\n\n4:00 PM - 5:15 PM\n\nLocation\n\nWhite Plains Public Library\n\nAddress\n\n100 Martine Avenue, White Plains, NY 10601\n\nSource\n\nWhite Plains Public Library\n\nMore Events\n\nRelated events\n\nIntro to Microsoft Excel, Part 1\n\nOct 7, 2026\n\nLearn how to create a simple spreadsheet and use formulas and functions with Microsoft Excel, the premier spreadsheet program.\n\nBattle of White Plains (History in the Igloo)\n\nOct 8, 2026\n\nJourney back in time to the Battle of White Plains, a pivotal moment in the Am erican Revolutionary War.\n\nWestchester During the Revolutionary War (History via Igloo)\n\nOct 11, 2026\n\nLearn about Westchester County during the Revolutionary War and what happened throughout the conflict."
     },
     {
-      "id": "page:/events/library-intro-to-microsoft-excel-part-3-2027-01-20/",
-      "sourceId": "page:/events/library-intro-to-microsoft-excel-part-3-2027-01-20/",
-      "title": "Intro to Microsoft Excel, Part 3",
-      "url": "/events/library-intro-to-microsoft-excel-part-3-2027-01-20/",
-      "type": "event",
-      "excerpt": "Learn how to use absolute cell references and work with summary and detail worksheets.",
-      "text": "Learn how to use absolute cell references and work with summary and detail worksheets.\n\nLearning\n\nIntro to Microsoft Excel, Part 3\n\nLearn how to use absolute cell references and work with summary and detail worksheets.\n\nAbout this event\n\nLearn how to use absolute cell references and work with summary and detail worksheets. Students should have taken Intro to Excel, Parts 1 and 2, or have had comparable experience. Check the library page for registration, tickets, and any schedule updates.\n\nAt a Glance\n\nStatus\n\nUpcoming\n\nDate\n\nWednesday, January 20, 2027\n\nTime\n\n4:00 PM - 5:15 PM\n\nLocation\n\nWhite Plains Public Library\n\nAddress\n\n100 Martine Avenue, White Plains, NY 10601\n\nSource\n\nWhite Plains Public Library\n\nMore Events\n\nRelated events\n\nLearn about 3D Printing (in the Igloo)\n\nDec 10, 2026\n\nLearn about 3D printing and how to use the Library's 3D printing services.\n\nVirtual Tours (in the Igloo)\n\nDec 17, 2026\n\nThis series of programs allows participants to virtually visit selected locations via the Igloo panoramic video room in the library.\n\nIntro to Microsoft Excel, Part 1\n\nJan 6, 2027\n\nLearn how to create a simple spreadsheet and use formulas and functions with Microsoft Excel, the world's most popular spreadsheet program."
-    },
-    {
       "id": "page:/events/library-jump-into-the-jurassic-vr-search-and-find-2026-10-16/",
       "sourceId": "page:/events/library-jump-into-the-jurassic-vr-search-and-find-2026-10-16/",
       "title": "Jump into the Jurassic: VR Search and Find!",
@@ -1675,6 +1666,15 @@ export default {
       "type": "event",
       "excerpt": "Experience Virtual Reality (VR) without a headset in the Library&#39;s panoramic content room.",
       "text": "Experience Virtual Reality (VR) without a headset in the Library&#39;s panoramic content room.\n\nLearning\n\nJump into the Jurassic: VR Search and Find!\n\nExperience Virtual Reality (VR) without a headset in the Library's panoramic content room.\n\nAbout this event\n\nExperience Virtual Reality (VR) without a headset in the Library's panoramic content room. Technology installed by Igloo Vision and funded by the Library Foundation/Optimum. Check the library page for registration, tickets, and any schedule updates.\n\nAt a Glance\n\nStatus\n\nPast\n\nDate\n\nFriday, October 16, 2026\n\nTime\n\n12:30 PM - 1:00 PM\n\nLocation\n\nWhite Plains Public Library\n\nAddress\n\n100 Martine Avenue, White Plains, NY 10601\n\nSource\n\nWhite Plains Public Library\n\nMore Events\n\nRelated events\n\nStep into a Safari: VR Search and Find!\n\nNov 7, 2026\n\nExperience Virtual Reality (VR) without a headset in the Library's panoramic content room.\n\nStep into a Safari: VR Search and Find!\n\nNov 10, 2026\n\nExperience Virtual Reality (VR) without a headset in the Library's panoramic content room.\n\nStep into a Safari: VR Search and Find!\n\nNov 24, 2026\n\nExperience Virtual Reality (VR) without a headset in the Library's panoramic content room."
+    },
+    {
+      "id": "page:/events/library-know-your-rights-virtual-workshop-2026-12-16/",
+      "sourceId": "page:/events/library-know-your-rights-virtual-workshop-2026-12-16/",
+      "title": "Know Your Rights Virtual Workshop",
+      "url": "/events/library-know-your-rights-virtual-workshop-2026-12-16/",
+      "type": "event",
+      "excerpt": "This workshop presented by Ardsley HEART will provide a clear overview of immigration policies and what they mean for individuals and families.",
+      "text": "This workshop presented by Ardsley HEART will provide a clear overview of immigration policies and what they mean for individuals and families.\n\nWorkshop\n\nKnow Your Rights Virtual Workshop\n\nThis workshop presented by Ardsley HEART will provide a clear overview of immigration policies and what they mean for individuals and families.\n\nAbout this event\n\nThis workshop presented by Ardsley HEART will provide a clear overview of immigration policies and what they mean for individuals and families. Participants will also receive practical guidance on how to respond to possible immigration enforcement actions. This session is designed to help community members stay informed, prepared, and empowered. Topics Covered: Identifying Agencies Warrant Essentials Types of immigration and law enforcement agents Your rights in different spaces and situations Interactions with ICE, Border Patrol, local police and sheriffs How to be prepared No registration is needed. Just Click This Zoom Link. You can also use the following phone number to call in: +1 929 436 2866 US (New York). This program is presented in collaboration with the Pound Ridge Library. Check the library page for registration, tickets, and any schedule updates.\n\nAt a Glance\n\nStatus\n\nUpcoming\n\nDate\n\nWednesday, December 16, 2026\n\nTime\n\n6:00 PM - 7:30 PM\n\nLocation\n\nWhite Plains Public Library\n\nAddress\n\n100 Martine Avenue, White Plains, NY 10601\n\nSource\n\nWhite Plains Public Library\n\nMore Events\n\nRelated events\n\nWOW Factor: Developing Your Personal Brand\n\nDec 8, 2026\n\nParticipants will explore what a personal brand is, and how their experience, organizational skills, communication skills, dependability, ability to be a team…\n\nClean Energy Workforce Opportunity\n\nMar 22, 2027\n\nSustainable Westchester, in partnership with Healthy Home Academy, is offering a FREE 5-week Clean Energy Workforce Training program.\n\nVirtual Clean Energy Workforce Opportuntiy\n\nOct 14, 2026\n\nSustainable Westchester, in partnership with Healthy Home Academy, is offering a FREE 5-week Clean Energy Workforce Training program."
     },
     {
       "id": "page:/events/library-learn-about-3d-printing-in-the-igloo-2026-12-10/",
