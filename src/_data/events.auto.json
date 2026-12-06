@@ -1,34 +1,5 @@
 [
   {
-    "id": "library-stretch-your-dough-meals-on-a-budget-2026-10-06",
-    "slug": "library-stretch-your-dough-meals-on-a-budget-2026-10-06",
-    "title": "Stretch Your Dough: Meals on a Budget",
-    "category": "Civic",
-    "shortSummary": "Learn practical strategies for preparing nutritious, delicious meals without overspending.",
-    "fullDescription": "Learn practical strategies for preparing nutritious, delicious meals without overspending. In this interactive workshop, participants will discover budget-friendly meal planning tips, smart grocery shopping techniques, and creative ways to make ingredients go further. Presented by Feeding Westchester , this program will help you maximize your food budget while creating healthy and satisfying meals for yourself and your family. Food samples will be provided Check the library page for registration, tickets, and any schedule updates.",
-    "startDate": "2026-10-06",
-    "endDate": "2026-10-06",
-    "startTime": "13:00",
-    "endTime": "14:30",
-    "locationName": "White Plains Public Library, Community Room",
-    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
-    "image": "/assets/img/events/civic.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://calendar.whiteplainslibrary.org/event/16812947",
-    "ctaLabel": "Open library page",
-    "featured": false,
-    "status": "past",
-    "tags": [
-      "educational presentations",
-      "adults",
-      "library"
-    ],
-    "organizer": "White Plains Public Library",
-    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/16812947",
-    "sourceLabel": "Library calendar",
-    "importSource": "library"
-  },
-  {
     "id": "city-court-street-market-2026-10-07",
     "slug": "city-court-street-market-2026-10-07",
     "title": "Court Street Market",
@@ -4411,7 +4382,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=5&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -4438,7 +4409,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=5&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
