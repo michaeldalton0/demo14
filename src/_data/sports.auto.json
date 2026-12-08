@@ -231,7 +231,7 @@
       "slug": "boys-varsity-ice-hockey",
       "sportSlug": "ice-hockey",
       "scheduleUrl": "https://www.schedulegalaxy.com/schools/719/teams/270229",
-      "gameCount": 4
+      "gameCount": 6
     },
     {
       "id": "270220",
@@ -766,6 +766,29 @@
       "summary": "Girls Varsity Bowling v. Harrison"
     },
     {
+      "id": "sports-1576203",
+      "gameId": "1576203",
+      "teamId": "270229",
+      "teamName": "Boys Varsity Ice Hockey",
+      "teamSlug": "boys-varsity-ice-hockey",
+      "sport": "Ice Hockey",
+      "sportSlug": "ice-hockey",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "Valhalla",
+      "isHome": true,
+      "title": "Boys Varsity Ice Hockey vs. Valhalla",
+      "gameType": "Regular Season",
+      "notes": "",
+      "startDate": "2026-12-11",
+      "startTime": "18:20",
+      "endTime": null,
+      "locationName": "Westchester Skating Academy",
+      "url": "https://www.schedulegalaxy.com/schools/719/teams/270229/games/1576203",
+      "seasonYear": "2026",
+      "summary": "Boys Varsity Ice Hockey v. Valhalla"
+    },
+    {
       "id": "sports-1559240",
       "gameId": "1559240",
       "teamId": "270076",
@@ -948,6 +971,29 @@
       "url": "https://www.schedulegalaxy.com/schools/719/teams/270346/games/1560282",
       "seasonYear": "2026",
       "summary": "Boys Varsity Swimming/Diving @ Harrison"
+    },
+    {
+      "id": "sports-1576213",
+      "gameId": "1576213",
+      "teamId": "270229",
+      "teamName": "Boys Varsity Ice Hockey",
+      "teamSlug": "boys-varsity-ice-hockey",
+      "sport": "Ice Hockey",
+      "sportSlug": "ice-hockey",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "Valhalla",
+      "isHome": true,
+      "title": "Boys Varsity Ice Hockey vs. Valhalla",
+      "gameType": "Regular Season",
+      "notes": "",
+      "startDate": "2027-01-21",
+      "startTime": "17:00",
+      "endTime": null,
+      "locationName": "Ebersole Rink",
+      "url": "https://www.schedulegalaxy.com/schools/719/teams/270229/games/1576213",
+      "seasonYear": "2026",
+      "summary": "Boys Varsity Ice Hockey v. Valhalla"
     },
     {
       "id": "sports-1560053",
