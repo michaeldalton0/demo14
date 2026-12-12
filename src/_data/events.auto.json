@@ -4767,7 +4767,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=11&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -4794,7 +4794,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=11&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -4821,7 +4821,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/17212945",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "arts and crafts",
       "educational presentations",
@@ -6818,6 +6818,35 @@
     "sourceUrl": "/sports/ice-hockey/",
     "sourceLabel": "White Plains High School Athletics",
     "importSource": "sports"
+  },
+  {
+    "id": "library-ywca-workshop-2027-01-28",
+    "slug": "library-ywca-workshop-2027-01-28",
+    "title": "YWCA Workshop",
+    "category": "Workshop",
+    "shortSummary": "Sister's Village E4th is a collaborative of the YWCA White Plains & Central Westchester, the Women's Mentoring Network, Inc., in partnership with Westchester…",
+    "fullDescription": "Sister's Village E4th is a collaborative of the YWCA White Plains & Central Westchester, the Women's Mentoring Network, Inc., in partnership with Westchester County Office for Women. Check the library page for registration, tickets, and any schedule updates.",
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-28",
+    "startTime": "18:00",
+    "endTime": "19:00",
+    "locationName": "White Plains Public Library, Community Room",
+    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
+    "image": "/assets/img/events/workshop.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://calendar.whiteplainslibrary.org/event/18175077",
+    "ctaLabel": "Open library page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "educational presentations",
+      "adults",
+      "library"
+    ],
+    "organizer": "White Plains Public Library",
+    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/18175077",
+    "sourceLabel": "Library calendar",
+    "importSource": "library"
   },
   {
     "id": "city-cdbg-2027-2028-annual-action-plan-public-hearing-1-2027-01-28",
