@@ -1,64 +1,5 @@
 [
   {
-    "id": "library-taking-a-broad-view-2026-10-13",
-    "slug": "library-taking-a-broad-view-2026-10-13",
-    "title": "Taking a Broad View",
-    "category": "Civic",
-    "shortSummary": "This virtual talk is based on the Derfner Museum&rsquo;s current exhibition, Taking a Broad View: Portrait Photography from the Collection , which features…",
-    "fullDescription": "This virtual talk is based on the Derfner Museum&rsquo;s current exhibition, Taking a Broad View: Portrait Photography from the Collection , which features more than two dozen images by fourteen photographers working in the United States from the late nineteenth through the early twenty-first centuries. The photographers featured employ a variety of portrait genres, including traditional headshots for entertainment or editorial use, candid portraits, environmental portraits, group and family portraits, and more. Their subjects reflect a range of American identities, from Fr&eacute;d&eacute;ric Brenner&rsquo;s women rabbis, cantors, faculty, and students in Manhattan to Larry Fink&rsquo;s young girl preparing for her first communion in the Bronx, from GisMo&rsquo;s Cuban American princesses in Miami to Toba Tucker&rsquo;s Pueblo community members in the Southwest, and such icons of American culture as Ray Charles, James Dean, Betty Friedan, Pete Seeger, and many others. Registration is required. Register here: https://us02web.zoom.us/meeting/register/qC5H41rmR1uCtmooV_BJIQ#/registration This program is presented in collaboration with the Mount Kisco Public Library and several other Westchester libraries. Check the library page for registration, tickets, and any schedule updates.",
-    "startDate": "2026-10-13",
-    "endDate": "2026-10-13",
-    "startTime": "15:00",
-    "endTime": "16:00",
-    "locationName": "White Plains Public Library, Ask Staff For More Information",
-    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
-    "image": "/assets/img/events/civic.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17408149",
-    "ctaLabel": "Open library page",
-    "featured": false,
-    "status": "past",
-    "tags": [
-      "educational presentations",
-      "arts and crafts",
-      "adults",
-      "library"
-    ],
-    "organizer": "White Plains Public Library",
-    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17408149",
-    "sourceLabel": "Library calendar",
-    "importSource": "library"
-  },
-  {
-    "id": "library-common-council-forum-2026-10-13",
-    "slug": "library-common-council-forum-2026-10-13",
-    "title": "Common Council Forum",
-    "category": "Civic",
-    "shortSummary": "How to Ask a Question: While no questions will be taken from the floor, it&rsquo;s important that your voice is heard.",
-    "fullDescription": "How to Ask a Question: While no questions will be taken from the floor, it&rsquo;s important that your voice is heard. To that end, here is how you can submit your question(s): Email your question(s) to Liz Schutt - elizschutt@gmail.com Write Common Council Election Question in the subject line Deadline for Question Submission is on Friday, October 2nd, 5pm. While we will not share your name and contact information at the Forum, we ask that you include the following information to ensure that White Plains Residents have their questions heard. Your Name: Your Address: Your Question: Questions Guidelines: Questions should be applicable to all candidates and center on White Plains issues rather than personalities. The League will review questions, consolidate similar ones and choose those that will reflect a wide range of issues. Here are some sample areas to consider when creating your questions: General Platform and Priorities Economy and Taxes Affordable Housing Development Infrastructure Transportation Social Policies, Equal Rights Public Safety Immigration Environmental Policies and Natural Resources Video: The forum will be recorded by White Plains Community Media and rebroadcast on Optimum channel 76 and Verizon channel 47 (schedule to be announced). It will also be available on the White Plains Community Media website www.wpcommunitymedia.org. Please note that the League of Women Voters policy does not allow personal video or audio recording of the forum. The only recording permissible will be by White Plains Community Cable. Check the library page for registration, tickets, and any schedule updates.",
-    "startDate": "2026-10-13",
-    "endDate": "2026-10-13",
-    "startTime": "19:00",
-    "endTime": "20:30",
-    "locationName": "White Plains Public Library, Auditorium",
-    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
-    "image": "/assets/img/events/civic.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://calendar.whiteplainslibrary.org/event/16522047",
-    "ctaLabel": "Open library page",
-    "featured": false,
-    "status": "past",
-    "tags": [
-      "public hearing",
-      "adults",
-      "library"
-    ],
-    "organizer": "White Plains Public Library",
-    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/16522047",
-    "sourceLabel": "Library calendar",
-    "importSource": "library"
-  },
-  {
     "id": "city-court-street-market-2026-10-14",
     "slug": "city-court-street-market-2026-10-14",
     "title": "Court Street Market",
@@ -4853,7 +4794,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=12&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -4880,7 +4821,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=12&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -4907,7 +4848,7 @@
     "externalUrl": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-2/2026-12-12",
     "ctaLabel": "Open county parks page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "county parks",
       "parks & recreation",
@@ -4936,7 +4877,7 @@
     "externalUrl": "/sports/basketball/",
     "ctaLabel": "See the full schedule",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "sports",
       "basketball",
@@ -4967,7 +4908,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/17158728",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "arts and crafts",
       "training and course instruction",
