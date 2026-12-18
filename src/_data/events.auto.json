@@ -5458,6 +5458,34 @@
     "importSource": "library"
   },
   {
+    "id": "countyparks-77th-annual-cheerleading-invitational-2027-01-13",
+    "slug": "countyparks-77th-annual-cheerleading-invitational-2027-01-13",
+    "title": "77th Annual Cheerleading Invitational",
+    "category": "Community",
+    "shortSummary": "The stage is set for the 77th Annual Westchester County Cheerleading Invitational, at which cheerleaders from high schools and middle schools across the county…",
+    "fullDescription": "The stage is set for the 77th Annual Westchester County Cheerleading Invitational, at which cheerleaders from high schools and middle schools across the county will showcase their strength and spirit. JV Competition January 13 and Varsity Competition January 14 Adults $10 Free for high school students (with valid ID) and younger attendees Parking $10 This event is proudly sponsored by Westchester County Parks and Westchester Parks Foundation , underscoring their commitment to supporting youth development and community spirit. Cost: $10. Check the county parks page for registration, tickets, and any schedule updates.",
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-13",
+    "startTime": "16:30",
+    "endTime": "21:00",
+    "locationName": "Westchester County Center",
+    "locationAddress": "198 Central Avenue, White Plains, NY, 10606",
+    "image": "/assets/img/events/community.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://parksevents.westchestercountyny.gov/event/77th-annual-cheerleading-invitational/2027-01-13",
+    "ctaLabel": "Open county parks page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "county parks",
+      "free"
+    ],
+    "organizer": "Westchester County Parks",
+    "sourceUrl": "https://parksevents.westchestercountyny.gov/event/77th-annual-cheerleading-invitational/2027-01-13",
+    "sourceLabel": "County Parks calendar",
+    "importSource": "countyparks"
+  },
+  {
     "id": "library-affordable-housing-in-white-plains-2027-01-13",
     "slug": "library-affordable-housing-in-white-plains-2027-01-13",
     "title": "Affordable Housing in White Plains",
@@ -5514,6 +5542,34 @@
     "sourceUrl": "https://calendar.whiteplainslibrary.org/event/18084387",
     "sourceLabel": "Library calendar",
     "importSource": "library"
+  },
+  {
+    "id": "countyparks-77th-annual-cheerleading-invitational-2027-01-14",
+    "slug": "countyparks-77th-annual-cheerleading-invitational-2027-01-14",
+    "title": "77th Annual Cheerleading Invitational",
+    "category": "Community",
+    "shortSummary": "The stage is set for the 77th Annual Westchester County Cheerleading Invitational, at which cheerleaders from high schools and middle schools across the county…",
+    "fullDescription": "The stage is set for the 77th Annual Westchester County Cheerleading Invitational, at which cheerleaders from high schools and middle schools across the county will showcase their strength and spirit. JV Competition January 13 and Varsity Competition January 14 Adults $10 Free for high school students (with valid ID) and younger attendees Parking $10 This event is proudly sponsored by Westchester County Parks and Westchester Parks Foundation , underscoring their commitment to supporting youth development and community spirit. Cost: $10. Check the county parks page for registration, tickets, and any schedule updates.",
+    "startDate": "2027-01-14",
+    "endDate": "2027-01-14",
+    "startTime": "08:00",
+    "endTime": "17:00",
+    "locationName": "Westchester County Center",
+    "locationAddress": "198 Central Avenue, White Plains, NY, 10606",
+    "image": "/assets/img/events/community.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://parksevents.westchestercountyny.gov/event/77th-annual-cheerleading-invitational/2027-01-14",
+    "ctaLabel": "Open county parks page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "county parks",
+      "free"
+    ],
+    "organizer": "Westchester County Parks",
+    "sourceUrl": "https://parksevents.westchestercountyny.gov/event/77th-annual-cheerleading-invitational/2027-01-14",
+    "sourceLabel": "County Parks calendar",
+    "importSource": "countyparks"
   },
   {
     "id": "sports-girls-varsity-basketball-vs-harrison-2027-01-14",
@@ -6296,6 +6352,35 @@
     "importSource": "city"
   },
   {
+    "id": "countyparks-miller-house-open-house-2027-01-30",
+    "slug": "countyparks-miller-house-open-house-2027-01-30",
+    "title": "Miller House Open House",
+    "category": "Parks & Recreation",
+    "shortSummary": "Drop-in to visit the former home of the Ann and Elijah Miller family, an average colonial Westchester family whose lives were changed forever when Washington and…",
+    "fullDescription": "Drop-in to visit the former home of the Ann and Elijah Miller family, an average colonial Westchester family whose lives were changed forever when Washington and his army fought for American independence. Located at 140 Virginia Rd, White Plains, NY 10603. Check the county parks page for registration, tickets, and any schedule updates.",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-30",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "locationName": "The Miller House",
+    "locationAddress": "140 Virginia Road, White Plains, NY, 10603",
+    "image": "/assets/img/events/parks.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-01-30",
+    "ctaLabel": "Open county parks page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "county parks",
+      "parks & recreation",
+      "family"
+    ],
+    "organizer": "Westchester County Parks",
+    "sourceUrl": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-01-30",
+    "sourceLabel": "County Parks calendar",
+    "importSource": "countyparks"
+  },
+  {
     "id": "library-who-am-i-a-poetry-writing-and-open-mic-experience-2027-02-01",
     "slug": "library-who-am-i-a-poetry-writing-and-open-mic-experience-2027-02-01",
     "title": "Who am I? A Poetry writing and Open Mic Experience",
@@ -6943,6 +7028,35 @@
     "importSource": "library"
   },
   {
+    "id": "countyparks-miller-house-open-house-2027-02-27",
+    "slug": "countyparks-miller-house-open-house-2027-02-27",
+    "title": "Miller House Open House",
+    "category": "Parks & Recreation",
+    "shortSummary": "Drop-in to visit the former home of the Ann and Elijah Miller family, an average colonial Westchester family whose lives were changed forever when Washington and…",
+    "fullDescription": "Drop-in to visit the former home of the Ann and Elijah Miller family, an average colonial Westchester family whose lives were changed forever when Washington and his army fought for American independence. Located at 140 Virginia Rd, White Plains, NY 10603. Check the county parks page for registration, tickets, and any schedule updates.",
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-27",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "locationName": "The Miller House",
+    "locationAddress": "140 Virginia Road, White Plains, NY, 10603",
+    "image": "/assets/img/events/parks.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-02-27",
+    "ctaLabel": "Open county parks page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "county parks",
+      "parks & recreation",
+      "family"
+    ],
+    "organizer": "Westchester County Parks",
+    "sourceUrl": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-02-27",
+    "sourceLabel": "County Parks calendar",
+    "importSource": "countyparks"
+  },
+  {
     "id": "library-league-of-women-voters-brown-bag-luncheon-2027-03-01",
     "slug": "library-league-of-women-voters-brown-bag-luncheon-2027-03-01",
     "title": "League of Women Voters Brown Bag Luncheon",
@@ -7351,6 +7465,35 @@
     "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17128789",
     "sourceLabel": "Library calendar",
     "importSource": "library"
+  },
+  {
+    "id": "countyparks-miller-house-open-house-2027-03-27",
+    "slug": "countyparks-miller-house-open-house-2027-03-27",
+    "title": "Miller House Open House",
+    "category": "Parks & Recreation",
+    "shortSummary": "Drop-in to visit the former home of the Ann and Elijah Miller family, an average colonial Westchester family whose lives were changed forever when Washington and…",
+    "fullDescription": "Drop-in to visit the former home of the Ann and Elijah Miller family, an average colonial Westchester family whose lives were changed forever when Washington and his army fought for American independence. Located at 140 Virginia Rd, White Plains, NY 10603. Check the county parks page for registration, tickets, and any schedule updates.",
+    "startDate": "2027-03-27",
+    "endDate": "2027-03-27",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "locationName": "The Miller House",
+    "locationAddress": "140 Virginia Road, White Plains, NY, 10603",
+    "image": "/assets/img/events/parks.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-03-27",
+    "ctaLabel": "Open county parks page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "county parks",
+      "parks & recreation",
+      "family"
+    ],
+    "organizer": "Westchester County Parks",
+    "sourceUrl": "https://parksevents.westchestercountyny.gov/event/miller-house-open-house-3/2027-03-27",
+    "sourceLabel": "County Parks calendar",
+    "importSource": "countyparks"
   },
   {
     "id": "library-noches-de-talento-2027-03-29",
