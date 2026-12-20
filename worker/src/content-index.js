@@ -1,5 +1,5 @@
 export default {
-  "generatedAt": "2026-12-20T10:45:59.567Z",
+  "generatedAt": "2026-12-20T15:42:28.651Z",
   "itemCount": 348,
   "items": [
     {
